@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { FiMenu, FiX, FiHome, FiUser, FiTool, FiShoppingBag } from 'react-icons/fi';
+import { FiMenu, FiX, FiHome, FiUser, FiTool, FiShoppingBag, FiYoutube } from 'react-icons/fi';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -10,6 +10,7 @@ const Navbar = () => {
     const navLinks = [
         { name: 'Home', path: '/', icon: <FiHome /> },
         { name: 'My Journey', path: '/resume', icon: <FiUser /> },
+        { name: 'Watch Me', path: '/watch-me', icon: <FiYoutube /> },
         { name: 'Tools', path: '/tools', icon: <FiTool /> },
         { name: 'Store', path: '/store', icon: <FiShoppingBag /> },
     ];

@@ -4,6 +4,7 @@ import Home from './pages/Home'
 import Resume from './pages/Resume'
 import Tools from './pages/Tools'
 import Store from './pages/Store'
+import WatchMe from './pages/WatchMe'
 
 function App() {
     return (
@@ -13,6 +14,7 @@ function App() {
                 <Route path="/resume" element={<Resume />} />
                 <Route path="/tools" element={<Tools />} />
                 <Route path="/store" element={<Store />} />
+                <Route path="/watch-me" element={<WatchMe />} />
             </Routes>
         </Layout>
     )

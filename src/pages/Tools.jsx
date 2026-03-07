@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { FaExternalLinkAlt, FaCode } from 'react-icons/fa';
 
-const tools = [
+const toolsBackup = [
     {
         id: 1,
         name: "Customer Data Ingestion Tool",
@@ -32,6 +32,8 @@ const tools = [
         link: "#"
     }
 ];
+
+const tools = [];
 
 const Tools = () => {
     return (
